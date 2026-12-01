@@ -9942,7 +9942,7 @@
       "market": "スタンダード（内国株式）",
       "sector": "情報・通信業",
       "price": 1084.0,
-      "change_pct": -1.9,
+      "change_pct": 0.0,
       "news_count": 3,
       "expectation_pct": 53.4,
       "confidence": "低(未確認情報が中心)",
@@ -48454,5 +48454,6 @@
       "earnings_soon": false,
       "rakuten_url": "https://www.rakuten-sec.co.jp/web/market/search/quote.html?ric=6644.T"
     }
-  ]
+  ],
+  "price_updated_at": "2026-12-01T12:47:57.215554+00:00"
 }

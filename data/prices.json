@@ -12157,7 +12157,7 @@
     "market": "スタンダード（内国株式）",
     "sector": "情報・通信業",
     "price": 1084.0,
-    "change_pct": -1.9
+    "change_pct": 0.0
   },
   {
     "code": "9509",
@@ -26301,7 +26301,7 @@
     "market": "グロース（内国株式）",
     "sector": "不動産業",
     "price": 4000.0,
-    "change_pct": 0.13
+    "change_pct": 0.0
   },
   {
     "code": "8157",
