@@ -11969,7 +11969,7 @@
       "market": "グロース（内国株式）",
       "sector": "情報・通信業",
       "price": 623.0,
-      "change_pct": -3.11,
+      "change_pct": 0.0,
       "news_count": 4,
       "expectation_pct": 53.1,
       "confidence": "低(未確認情報が中心)",
@@ -13766,7 +13766,7 @@
       "market": "グロース（内国株式）",
       "sector": "医薬品",
       "price": 434.0,
-      "change_pct": -4.82,
+      "change_pct": 0.0,
       "news_count": 2,
       "expectation_pct": 52.6,
       "confidence": "低(未確認情報が中心)",
@@ -20663,7 +20663,7 @@
       "market": "グロース（内国株式）",
       "sector": "情報・通信業",
       "price": 1006.0,
-      "change_pct": -3.45,
+      "change_pct": 0.0,
       "news_count": 0,
       "expectation_pct": 50.0,
       "confidence": "低(ニュース取得失敗)",
@@ -29656,7 +29656,7 @@
       "market": "グロース（内国株式）",
       "sector": "不動産業",
       "price": 3510.0,
-      "change_pct": -3.97,
+      "change_pct": 0.0,
       "news_count": 1,
       "expectation_pct": 48.8,
       "confidence": "低(未確認情報が中心)",
@@ -56508,5 +56508,6 @@
       "earnings_soon": false,
       "rakuten_url": "https://www.rakuten-sec.co.jp/web/market/search/quote.html?ric=9258.T"
     }
-  ]
+  ],
+  "price_updated_at": "2026-12-16T10:31:34.929755+00:00"
 }

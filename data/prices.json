@@ -4629,7 +4629,7 @@
     "market": "グロース（内国株式）",
     "sector": "医薬品",
     "price": 434.0,
-    "change_pct": -4.82
+    "change_pct": 0.0
   },
   {
     "code": "8742",
@@ -6821,7 +6821,7 @@
     "market": "グロース（内国株式）",
     "sector": "情報・通信業",
     "price": 623.0,
-    "change_pct": -3.11
+    "change_pct": 0.0
   },
   {
     "code": "3653",
@@ -11293,7 +11293,7 @@
     "market": "グロース（内国株式）",
     "sector": "情報・通信業",
     "price": 1006.0,
-    "change_pct": -3.45
+    "change_pct": 0.0
   },
   {
     "code": "8023",
@@ -12693,7 +12693,7 @@
     "market": "スタンダード（内国株式）",
     "sector": "情報・通信業",
     "price": 1135.0,
-    "change_pct": 0.71
+    "change_pct": 0.0
   },
   {
     "code": "8343",
@@ -25349,7 +25349,7 @@
     "market": "グロース（内国株式）",
     "sector": "不動産業",
     "price": 3510.0,
-    "change_pct": -3.97
+    "change_pct": 0.0
   },
   {
     "code": "8030",
