@@ -49919,7 +49919,7 @@
       "market": "プライム（内国株式）",
       "sector": "機械",
       "price": 2551.0,
-      "change_pct": -2.0,
+      "change_pct": 2.9,
       "news_count": 0,
       "expectation_pct": 42.4,
       "confidence": "低(関連ニュースなし)",
@@ -52090,5 +52090,6 @@
       "earnings_soon": false,
       "rakuten_url": "https://www.rakuten-sec.co.jp/web/market/search/quote.html?ric=3333.T"
     }
-  ]
+  ],
+  "price_updated_at": "2026-12-31T04:09:35.339045+00:00"
 }
