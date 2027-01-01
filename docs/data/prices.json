@@ -4293,7 +4293,7 @@
     "market": "グロース（内国株式）",
     "sector": "医薬品",
     "price": 428.0,
-    "change_pct": -1.15
+    "change_pct": 0.0
   },
   {
     "code": "3815",
@@ -8253,7 +8253,7 @@
     "market": "グロース（内国株式）",
     "sector": "情報・通信業",
     "price": 773.0,
-    "change_pct": 7.36
+    "change_pct": 0.0
   },
   {
     "code": "8219",
@@ -13965,7 +13965,7 @@
     "market": "スタンダード（内国株式）",
     "sector": "情報・通信業",
     "price": 1331.0,
-    "change_pct": -4.38
+    "change_pct": 0.0
   },
   {
     "code": "7570",
@@ -15293,7 +15293,7 @@
     "market": "グロース（内国株式）",
     "sector": "情報・通信業",
     "price": 1500.0,
-    "change_pct": 5.41
+    "change_pct": 0.0
   },
   {
     "code": "428A",
@@ -16110,6 +16110,14 @@
     "sector": "情報・通信業",
     "price": 1609.0,
     "change_pct": 0.88
+  },
+  {
+    "code": "1882",
+    "name": "東亜道路工業",
+    "market": "プライム（内国株式）",
+    "sector": "建設業",
+    "price": 1610.0,
+    "change_pct": 0.19
   },
   {
     "code": "8706",
@@ -25101,7 +25109,7 @@
     "market": "グロース（内国株式）",
     "sector": "不動産業",
     "price": 3570.0,
-    "change_pct": -3.38
+    "change_pct": 0.0
   },
   {
     "code": "4072",
